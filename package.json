@@ -1,0 +1,23 @@
+{
+  "name": "test-practice",
+  "version": "1.0.0",
+  "description": "JS Test Practice with Jest",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iiTzAki/test-practice.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/iiTzAki/test-practice/issues"
+  },
+  "homepage": "https://github.com/iiTzAki/test-practice#readme",
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.17",
+    "jest": "^30.5.2"
+  }
+}
